@@ -5,7 +5,7 @@ description: "How much an Amazon FBA reimbursement is worth, not whether one is 
 
 ## What a loss is worth
 
-A unit lost before a customer order is valued at sourcing cost from each store's own date, after 2025-03-31 in the US, CA, UK, DE, FR, IT and ES texts (VR2, VR4).
+A unit lost before a customer order is valued at sourcing cost, from 2025-03-31 in the US and the UK; the CA, DE, FR, IT and ES redlines state the rule without its start (VR2, VR4).
 Sourcing cost is the seller's approved Manage Your Sourcing Cost (MYSC) figure, else Amazon's estimate (VR5, VR8).
 A unit lost after an order is valued on the order; which basis a store applies today is read in Amazon's documents, not yet seen on a live account (VR27).
 Unsellable units take a reduced estimated cost before an order; after one, the US, CA, UK and DE texts give the discounted sale price minus fees (VR25, VR26).
