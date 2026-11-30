@@ -8,7 +8,8 @@
 
 ## Sourcing cost
 
-- Pre-order losses are valued at sourcing cost from the date each store's text gives; the redlines regenerated on 2025-02-24 for the US, CA, UK, DE, FR, IT and ES, and the US and CA Chinese texts, carry a start after 2025-03-31 and the page name "Manage Your Sourcing Cost" (Chinese: 管理您的采购成本) (VR2).
+- Pre-order losses are valued at sourcing cost; the redlines regenerated on 2025-02-24 for the US, CA, UK, DE, FR, IT and ES, and the US and CA Chinese texts, state the rule, date the refresh of Amazon's estimates after 2025-03-31, and name the page "Manage Your Sourcing Cost" (Chinese: 管理您的采购成本) (VR2).
+- Amazon announced the start for 2025-03-10 and moved it to 2025-03-31 in the US and the UK (posts of 2025-02-28); the page first called Manage Your Manufacturing Cost is Manage Your Sourcing Cost (VR2).
 - The FR, IT and ES redlines were read from their text layers only, not rendered (VR2).
 - Amazon's US definition is the "cost to source a product from a manufacturer, wholesaler, or reseller, or to produce the item"; the first UK draft (2024-12-11) read "the cost to acquire, purchase, or produce the item", and the UK's 2025-02-24 text uses the US wording (VR3).
 - Shipping, handling and customs duties are excluded in every version, Japan's included (VR3).
