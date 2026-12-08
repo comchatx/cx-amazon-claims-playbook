@@ -1,6 +1,6 @@
 {
   "name": "@comchatx/cx-amazon-claims-playbook",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Checks what Amazon may owe you, and says where to claim.",
   "license": "MIT",
   "author": "ComChatX",
@@ -71,14 +71,6 @@
       {
         "on": "cx-amazon-sp-api",
         "need": "required"
-      },
-      {
-        "on": "cx-amazon-seller",
-        "need": "optional",
-        "why": {
-          "en": "Tells cx from the start that you sell on Amazon.",
-          "zh": "用于让 cx 从第一条消息起就知道你在亚马逊开店。"
-        }
       },
       {
         "on": "@comchatx/cx-amazon-stock-playbook",
