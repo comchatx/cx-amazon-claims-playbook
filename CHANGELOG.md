@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8
+
+- `comchatx.builds` no longer lists `cx-amazon-seller`: nothing in the package uses it.
+
 ## 0.1.7
 
 - `claim-value` gives sourcing-cost valuation's start for the US and the UK alone: the other stores' redlines date only the refresh of Amazon's estimates. It states the start's move from 2025-03-10 and the page's first name.
