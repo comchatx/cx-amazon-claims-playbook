@@ -1,6 +1,6 @@
 # Developing cx-amazon-claims-playbook
 
-The README is written for a seller, in English (`README.md`) and Chinese (`README.zh-CN.md`), and the Plugins page draws it. This file is for whoever works on the package. The README's words, the card's name and line and the templates' and skills' lines are the copy seat's, and wait on Jack's signature; `test/words.ts` holds them.
+The README is written for a seller, in English (`README.md`) and Chinese (`README.zh-CN.md`), and the Plugins page draws it. This file is for whoever works on the package. The README's words, the card's name and line and the templates' and skills' lines are the copy seat's, and wait on their signature; `test/words.ts` holds them.
 
 This is a [pi](https://pi.dev) package that tells cx what Amazon owes an FBA seller and when each claim closes, read through SP-API. It is written for the assistant in a [ComChatX](https://comchatx.com) seller's box. It reads the seller's account through the box's `cx` command and the [`cx-amazon-sp-api`](https://github.com/comchatx/cx-amazon-sp-api) package. `cx-amazon-seller` tells cx the seller sells on Amazon.
 

@@ -1,4 +1,4 @@
-/** The copy seat's words, with Jack for his signature: the card's name in each language and its line, each template's and each skill's words, the Overview. */
+/** The copy seat's words, for their signature: the card's name in each language and its line, each template's and each skill's words, the Overview. */
 export const NAME = "Amazon Claims Playbook";
 export const NAME_ZH = "亚马逊索赔分析手册";
 export const LINE = { en: "Checks what Amazon may owe you, and says where to claim.", zh: "核对亚马逊可能该赔的货和钱，说明每类去哪索赔。" } as const;
